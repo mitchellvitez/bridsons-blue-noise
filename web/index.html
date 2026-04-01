@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <body>
+    <style>
+      body, html, canvas {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        display: block;
+      }
+    </style>
+    <canvas id="bevy-canvas"></canvas>
+    <script type="module">
+    import init from './out/blue_noise_bevy.js'
+    init()
+      .then(() => window.parent.postMessage('bevy-ready', '*'))
+      .catch(e => {
+        if (!e.message?.startsWith("Using exceptions for control flow")) throw e;
+      });
+  </script>
+  </body>
+</html>

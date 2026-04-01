@@ -1,0 +1,16 @@
+[package]
+name = "blue_noise_bevy"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[dependencies]
+bevy = { version = "0.18", features = ["web"] }
+rand = "0.8"
+getrandom = { version = "0.2", features = ["js"] }
+
