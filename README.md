@@ -2,6 +2,12 @@
 
 See the corresponding blog post at [vitez.me/bridsons-blue-noise](//vitez.me/bridsons-blue-noise)
 
+To run the demo locally:
+
+```sh
+cargo run
+```
+
 To build for web:
 
 ```sh
